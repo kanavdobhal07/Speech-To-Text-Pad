@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto;
+}
+
+header {
+    height: 65px;
+    background-color: black;
+    color: bisque;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: large;
+}
+
+/* Action container */
+
+.action-cont {
+    height: 800px;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.action-cont>textarea {
+    width: 500px;
+    height: 500px;
+    font-size: x-large;
+    background-color: black;
+    color: bisque;
+}
+
+.action-buttons-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+.button {
+    display: flex;
+    border-radius: 15px;
+    height: 100px;
+    width: 150px;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: medium;
+}
+
+.button>i {
+    font-size: x-large;
+}
+
+.start {
+    background-color: green;
+
+}
+
+.pause {
+    background-color: orange;
+    display: none;
+}
+
+.resume {
+    background-color: pink;
+    display: none;
+}
+
+.save {
+    background-color: blue;
+    display: none;
+}
+
+.discard {
+    background-color: red;
+    display: none;
+}
+
+/* Notebook */
+
+.note-book {
+    text-align: center;
+    color: bisque;
+    background-color: black;
+    min-height: 101px;
+    padding: 15px;
+}
+
+.note-book>h1 {
+    margin-bottom: 15px;
+}
+
+.notes {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+.note {
+    height: 100px;
+    width: 300px;
+    font-size: large;
+    background-color: bisque;
+}
